@@ -1,0 +1,552 @@
+[lmbench3.0 results for Linux soe-2531-p-lin.cfs.uoguelph.ca 3.10.0-1160.83.1.el7.x86_64 #1 SMP Wed Jan 25 16:41:43 UTC 2023 x86_64 x86_64 x86_64 GNU/Linux]
+[LMBENCH_VER: 3.0-a9]
+[BENCHMARK_HARDWARE: YES]
+[BENCHMARK_OS: NO]
+[ALL: 512 1k 2k 4k 8k 16k 32k 64k 128k 256k 512k 1m 2m 4m 8m 16m 32m 64m 128m 256m 512m 1024m 2048m 4096m]
+[DISKS: ]
+[DISK_DESC: ]
+[ENOUGH: 10000]
+[FAST: ]
+[FASTMEM: YES]
+[FILE: /usr/tmp/XXX]
+[FSDIR: /usr/tmp]
+[HALF: 512 1k 2k 4k 8k 16k 32k 64k 128k 256k 512k 1m 2m 4m 8m 16m 32m 64m 128m 256m 512m 1024m 2048m]
+[INFO: INFO.soe-2531-p-lin.cfs.uoguelph.ca]
+[LINE_SIZE: ]
+[LOOP_O: 0.00000076]
+[MB: 8000]
+[MHZ: 2100]
+[MOTHERBOARD: ]
+[NETWORKS: ]
+[PROCESSORS: 1]
+[REMOTE: ]
+[SLOWFS: NO]
+[OS: x86_64-linux-gnu]
+[SYNC_MAX: 1]
+[LMBENCH_SCHED: DEFAULT]
+[TIMING_O: 0]
+[LMBENCH VERSION: 3.0-a9]
+[USER: efigetak]
+[HOSTNAME: soe-2531-p-lin.cfs.uoguelph.ca]
+[NODENAME: soe-2531-p-lin.cfs.uoguelph.ca]
+[SYSNAME: Linux]
+[PROCESSOR: x86_64]
+[MACHINE: x86_64]
+[RELEASE: 3.10.0-1160.83.1.el7.x86_64]
+[VERSION: #1 SMP Wed Jan 25 16:41:43 UTC 2023]
+[Tue Jan 16 11:57:52 EST 2024]
+[ 11:57:52 up 7:36, 2 users, load average: 0.16, 0.79, 0.72]
+[net: Kernel Interface table]
+[net: Iface             MTU    RX-OK RX-ERR RX-DRP RX-OVR    TX-OK TX-ERR TX-DRP TX-OVR Flg]
+[net: eth0             1500   839980      0      2 0        202607      0      0      0 BMRU]
+[if: eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500]
+[if: inet 10.16.7.49  netmask 255.255.255.0  broadcast 10.16.7.255]
+[if: inet6 fe80::d676:eed7:49a:ad6f  prefixlen 64  scopeid 0x20<link>]
+[if: inet6 fe80::accc:28e8:c6f6:defb  prefixlen 64  scopeid 0x20<link>]
+[if: ether 00:15:5d:8a:ac:00  txqueuelen 1000  (Ethernet)]
+[if: RX packets 839992  bytes 935642652 (892.2 MiB)]
+[if: RX errors 0  dropped 2  overruns 0  frame 0]
+[if: TX packets 202619  bytes 347716923 (331.6 MiB)]
+[if: TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0]
+[if: ]
+[net: lo              65536      120      0      0 0           120      0      0      0 LRU]
+[if: lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536]
+[if: inet 127.0.0.1  netmask 255.0.0.0]
+[if: inet6 ::1  prefixlen 128  scopeid 0x10<host>]
+[if: loop  txqueuelen 1000  (Local Loopback)]
+[if: RX packets 120  bytes 9062 (8.8 KiB)]
+[if: RX errors 0  dropped 0  overruns 0  frame 0]
+[if: TX packets 120  bytes 9062 (8.8 KiB)]
+[if: TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0]
+[if: ]
+[net: virbr0           1500        0      0      0 0             0      0      0      0 BMU]
+[if: virbr0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500]
+[if: inet 192.168.122.1  netmask 255.255.255.0  broadcast 192.168.122.255]
+[if: ether 52:54:00:66:10:47  txqueuelen 1000  (Ethernet)]
+[if: RX packets 0  bytes 0 (0.0 B)]
+[if: RX errors 0  dropped 0  overruns 0  frame 0]
+[if: TX packets 0  bytes 0 (0.0 B)]
+[if: TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0]
+[if: ]
+[mount: sysfs on /sys type sysfs (rw,nosuid,nodev,noexec,relatime,seclabel)]
+[mount: proc on /proc type proc (rw,nosuid,nodev,noexec,relatime)]
+[mount: devtmpfs on /dev type devtmpfs (rw,nosuid,seclabel,size=5906460k,nr_inodes=1476615,mode=755)]
+[mount: securityfs on /sys/kernel/security type securityfs (rw,nosuid,nodev,noexec,relatime)]
+[mount: tmpfs on /dev/shm type tmpfs (rw,nosuid,nodev,seclabel)]
+[mount: devpts on /dev/pts type devpts (rw,nosuid,noexec,relatime,seclabel,gid=5,mode=620,ptmxmode=000)]
+[mount: tmpfs on /run type tmpfs (rw,nosuid,nodev,seclabel,mode=755)]
+[mount: tmpfs on /sys/fs/cgroup type tmpfs (ro,nosuid,nodev,noexec,seclabel,mode=755)]
+[mount: cgroup on /sys/fs/cgroup/systemd type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,xattr,release_agent=/usr/lib/systemd/systemd-cgroups-agent,name=systemd)]
+[mount: pstore on /sys/fs/pstore type pstore (rw,nosuid,nodev,noexec,relatime)]
+[mount: efivarfs on /sys/firmware/efi/efivars type efivarfs (rw,nosuid,nodev,noexec,relatime)]
+[mount: cgroup on /sys/fs/cgroup/freezer type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,freezer)]
+[mount: cgroup on /sys/fs/cgroup/net_cls,net_prio type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,net_prio,net_cls)]
+[mount: cgroup on /sys/fs/cgroup/cpu,cpuacct type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,cpuacct,cpu)]
+[mount: cgroup on /sys/fs/cgroup/pids type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,pids)]
+[mount: cgroup on /sys/fs/cgroup/hugetlb type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,hugetlb)]
+[mount: cgroup on /sys/fs/cgroup/perf_event type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,perf_event)]
+[mount: cgroup on /sys/fs/cgroup/memory type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,memory)]
+[mount: cgroup on /sys/fs/cgroup/blkio type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,blkio)]
+[mount: cgroup on /sys/fs/cgroup/devices type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,devices)]
+[mount: cgroup on /sys/fs/cgroup/cpuset type cgroup (rw,nosuid,nodev,noexec,relatime,seclabel,cpuset)]
+[mount: configfs on /sys/kernel/config type configfs (rw,relatime)]
+[mount: /dev/mapper/centos-root on / type xfs (rw,relatime,seclabel,attr2,inode64,noquota)]
+[mount: selinuxfs on /sys/fs/selinux type selinuxfs (rw,relatime)]
+[mount: systemd-1 on /proc/sys/fs/binfmt_misc type autofs (rw,relatime,fd=30,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=12457)]
+[mount: hugetlbfs on /dev/hugepages type hugetlbfs (rw,relatime,seclabel)]
+[mount: mqueue on /dev/mqueue type mqueue (rw,relatime,seclabel)]
+[mount: debugfs on /sys/kernel/debug type debugfs (rw,relatime)]
+[mount: fusectl on /sys/fs/fuse/connections type fusectl (rw,relatime)]
+[mount: binfmt_misc on /proc/sys/fs/binfmt_misc type binfmt_misc (rw,relatime)]
+[mount: /dev/sda2 on /boot type xfs (rw,relatime,seclabel,attr2,inode64,noquota)]
+[mount: /dev/sda1 on /boot/efi type vfat (rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=ascii,shortname=winnt,errors=remount-ro)]
+[mount: /dev/mapper/centos-tmp on /tmp type xfs (rw,relatime,seclabel,attr2,inode64,noquota)]
+[mount: /dev/mapper/centos-home on /home type xfs (rw,relatime,seclabel,attr2,inode64,noquota)]
+[mount: sunrpc on /var/lib/nfs/rpc_pipefs type rpc_pipefs (rw,relatime)]
+[mount: /etc/auto.misc on /misc type autofs (rw,relatime,fd=5,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26086)]
+[mount: -hosts on /net type autofs (rw,relatime,fd=11,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26200)]
+[mount: auto.engg6500 on /opt/engg6500 type autofs (rw,relatime,fd=17,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26227)]
+[mount: auto.home on /export type autofs (rw,relatime,fd=23,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26272)]
+[mount: auto.eclipse on /opt/eclipse type autofs (rw,relatime,fd=29,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26279)]
+[mount: auto.matlab on /opt/matlab type autofs (rw,relatime,fd=35,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26294)]
+[mount: auto.xilinx on /opt/Xilinx type autofs (rw,relatime,fd=41,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26336)]
+[mount: auto.engg4450 on /opt/engg4450 type autofs (rw,relatime,fd=47,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26341)]
+[mount: auto.engg4540 on /opt/engg4540 type autofs (rw,relatime,fd=53,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26345)]
+[mount: auto.ccs on /ccs type autofs (rw,relatime,fd=59,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26350)]
+[mount: auto.altera on /opt/altera type autofs (rw,relatime,fd=65,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26356)]
+[mount: auto.cplex on /opt/CPLEX type autofs (rw,relatime,fd=71,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26378)]
+[mount: auto.abc on /opt/abc type autofs (rw,relatime,fd=77,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26391)]
+[mount: auto.enthought on /opt/enthought type autofs (rw,relatime,fd=83,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26400)]
+[mount: auto.espresso on /opt/espresso-ab type autofs (rw,relatime,fd=89,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26416)]
+[mount: auto.cudd on /opt/cudd type autofs (rw,relatime,fd=95,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26426)]
+[mount: auto.sis on /opt/sis type autofs (rw,relatime,fd=101,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26464)]
+[mount: auto.opencv on /opt/opencv type autofs (rw,relatime,fd=107,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26470)]
+[mount: auto.coventor on /opt/coventor type autofs (rw,relatime,fd=113,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26476)]
+[mount: auto.anaconda on /opt/anaconda type autofs (rw,relatime,fd=119,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26487)]
+[mount: auto.weka on /opt/weka type autofs (rw,relatime,fd=125,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26493)]
+[mount: auto.minisat on /opt/minisat type autofs (rw,relatime,fd=131,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26509)]
+[mount: auto.socs on /socs type autofs (rw,relatime,fd=137,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26518)]
+[mount: auto.cadence on /opt/cadence type autofs (rw,relatime,fd=143,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26526)]
+[mount: auto.engg3130 on /opt/engg3130 type autofs (rw,relatime,fd=149,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26530)]
+[mount: auto.cmc_stc2 on /CMC_STC2 type autofs (rw,relatime,fd=155,pgrp=1268,timeout=300,minproto=5,maxproto=5,indirect,pipe_ino=26554)]
+[mount: storage3.soe.uoguelph.ca:/home on /export/home type nfs4 (rw,relatime,vers=4.1,rsize=1048576,wsize=1048576,namlen=255,hard,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=10.16.7.49,local_lock=none,addr=10.6.1.162)]
+[mount: tmpfs on /run/user/68105 type tmpfs (rw,nosuid,nodev,relatime,seclabel,size=1184660k,mode=700,uid=68105,gid=20113)]
+[mount: gvfsd-fuse on /run/user/68105/gvfs type fuse.gvfsd-fuse (rw,nosuid,nodev,relatime,user_id=68105,group_id=20113)]
+[mount: storage3.soe.uoguelph.ca:/software/linux/espresso-ab/bin on /opt/espresso-ab/bin type nfs4 (rw,relatime,vers=4.1,rsize=1048576,wsize=1048576,namlen=255,hard,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=10.16.7.49,local_lock=none,addr=10.6.1.162)]
+[mount: storage3.soe.uoguelph.ca:/software/linux/matlab/R2012a on /opt/matlab/R2012a type nfs4 (rw,relatime,vers=4.1,rsize=1048576,wsize=1048576,namlen=255,hard,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=10.16.7.49,local_lock=none,addr=10.6.1.162)]
+[mount: storage3.soe.uoguelph.ca:/software/linux/minisat/2.2.0 on /opt/minisat/2.2.0 type nfs4 (rw,relatime,vers=4.1,rsize=1048576,wsize=1048576,namlen=255,hard,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=10.16.7.49,local_lock=none,addr=10.6.1.162)]
+integer bit: 0.23 nanoseconds
+integer add: 0.23 nanoseconds
+integer mul: 0.68 nanoseconds
+integer div: 2.47 nanoseconds
+integer mod: 3.62 nanoseconds
+int64 bit: 0.23 nanoseconds
+uint64 add: 0.22 nanoseconds
+int64 mul: 0.68 nanoseconds
+int64 div: 3.39 nanoseconds
+int64 mod: 4.28 nanoseconds
+float add: 0.45 nanoseconds
+float mul: 0.90 nanoseconds
+float div: 2.51 nanoseconds
+double add: 0.45 nanoseconds
+double mul: 0.91 nanoseconds
+double div: 3.18 nanoseconds
+float bogomflops: 0.68 nanoseconds
+double bogomflops: 0.90 nanoseconds
+integer bit parallelism: 4.26
+integer add parallelism: 2.38
+integer mul parallelism: 3.31
+integer div parallelism: 1.84
+integer mod parallelism: 2.84
+int64 bit parallelism: 4.00
+int64 add parallelism: 2.00
+int64 mul parallelism: 3.44
+int64 div parallelism: 1.50
+int64 mod parallelism: 1.90
+float add parallelism: 4.01
+float mul parallelism: 7.84
+float div parallelism: 3.67
+double add parallelism: 4.01
+double mul parallelism: 7.88
+double div parallelism: 3.51
+
+"libc bcopy unaligned
+0.000512 91527.39
+0.001024 120253.21
+0.002048 135108.24
+0.004096 139181.54
+0.008192 129060.01
+0.016384 139759.06
+0.032768 60008.71
+0.065536 62620.39
+0.131072 60954.81
+0.262144 62290.69
+0.524288 53837.64
+1.05 30459.95
+2.10 25978.67
+4.19 25236.05
+8.39 18774.86
+16.78 13568.92
+33.55 12352.54
+67.11 12731.71
+134.22 12967.90
+268.44 12881.40
+536.87 12603.20
+1073.74 12534.34
+2147.48 12397.22
+
+"libc bcopy aligned
+0.000512 92385.94
+0.001024 123290.43
+0.002048 137083.07
+0.004096 139665.28
+0.008192 139545.71
+0.016384 140623.11
+0.032768 59317.34
+0.065536 59881.26
+0.131072 63234.17
+0.262144 62238.33
+0.524288 57162.25
+1.05 30536.36
+2.10 25915.96
+4.19 23266.03
+8.39 15115.91
+16.78 13556.74
+33.55 12637.01
+67.11 12837.66
+134.22 12764.41
+268.44 12728.09
+536.87 12422.68
+1073.74 12479.42
+2147.48 12344.98
+
+Memory bzero bandwidth
+0.000512 98542.09
+0.001024 115999.61
+0.002048 128140.21
+0.004096 133760.45
+0.008192 132020.16
+0.016384 135477.38
+0.032768 139832.12
+0.065536 68062.79
+0.131072 67314.69
+0.262144 67267.23
+0.524288 66968.51
+1.05 57384.29
+2.10 42704.29
+4.19 41208.77
+8.39 41034.42
+16.78 40761.71
+33.55 20766.02
+67.11 16600.15
+134.22 15078.10
+268.44 14861.07
+536.87 14463.90
+1073.74 14445.41
+2147.48 14442.79
+4294.97 14619.22
+
+"unrolled bcopy unaligned
+0.000512 35568.79
+0.001024 35354.36
+0.002048 35352.63
+0.004096 35306.55
+0.008192 35415.13
+0.016384 35351.55
+0.032768 27589.77
+0.065536 27589.64
+0.131072 27550.54
+0.262144 27868.97
+0.524288 26670.48
+1.05 24100.50
+2.10 22202.04
+4.19 22859.25
+8.39 23627.73
+16.78 15159.68
+33.55 11822.23
+67.11 11040.37
+134.22 10453.91
+268.44 10536.38
+536.87 10290.01
+1073.74 10365.80
+2147.48 10498.63
+
+"unrolled partial bcopy unaligned
+0.000512 117210.15
+0.001024 141341.63
+0.002048 141595.30
+0.004096 141820.18
+0.008192 141784.21
+0.016384 140548.12
+0.032768 56587.88
+0.065536 57002.57
+0.131072 56292.15
+0.262144 56093.20
+0.524288 46949.78
+1.05 26278.67
+2.10 26650.22
+4.19 27703.96
+8.39 27186.96
+16.78 18404.48
+33.55 12932.41
+67.11 12050.43
+134.22 11347.46
+268.44 11304.93
+536.87 11074.98
+1073.74 11083.10
+2147.48 11051.27
+
+Memory read bandwidth
+0.000512 33232.10
+0.001024 33856.66
+0.002048 34200.99
+0.004096 34214.32
+0.008192 34334.56
+0.016384 33969.25
+0.032768 34286.45
+0.065536 32494.14
+0.131072 33135.59
+0.262144 33210.77
+0.524288 32954.70
+1.05 32666.78
+2.10 32257.79
+4.19 32696.71
+8.39 32666.50
+16.78 32513.98
+33.55 27023.70
+67.11 22626.05
+134.22 21144.97
+268.44 20047.46
+536.87 19694.46
+1073.74 19807.81
+2147.48 19666.14
+4294.97 19822.16
+
+Memory partial read bandwidth
+0.000512 168388.42
+0.001024 172995.60
+0.002048 191378.06
+0.004096 199118.14
+0.008192 205447.49
+0.016384 198392.44
+0.032768 203986.50
+0.065536 122605.08
+0.131072 122951.42
+0.262144 123314.29
+0.524288 116914.56
+1.05 105101.79
+2.10 68500.89
+4.19 65836.79
+8.39 73121.40
+16.78 53391.76
+33.55 36083.27
+67.11 27887.66
+134.22 26014.55
+268.44 24679.18
+536.87 24351.20
+1073.74 23966.38
+2147.48 24118.46
+4294.97 23862.39
+
+Memory write bandwidth
+0.000512 35328.46
+0.001024 35260.19
+0.002048 35417.39
+0.004096 35436.25
+0.008192 35353.64
+0.016384 35240.97
+0.032768 35376.10
+0.065536 31415.86
+0.131072 30953.14
+0.262144 30798.60
+0.524288 30911.99
+1.05 30673.83
+2.10 28301.90
+4.19 28136.58
+8.39 28047.50
+16.78 27979.21
+33.55 19846.31
+67.11 15105.54
+134.22 14282.28
+268.44 13756.04
+536.87 13343.38
+1073.74 13363.81
+2147.48 13278.61
+4294.97 13374.67
+
+Memory partial write bandwidth
+0.000512 140437.91
+0.001024 141681.69
+0.002048 140815.53
+0.004096 140941.48
+0.008192 141815.63
+0.016384 139571.04
+0.032768 138140.24
+0.065536 65665.42
+0.131072 65380.73
+0.262144 66148.73
+0.524288 66107.12
+1.05 57881.64
+2.10 43322.67
+4.19 41282.52
+8.39 41106.23
+16.78 40737.22
+33.55 27009.20
+67.11 16714.54
+134.22 15406.08
+268.44 15009.81
+536.87 14756.50
+1073.74 14569.29
+2147.48 14644.70
+4294.97 14586.75
+
+Memory partial read/write bandwidth
+0.000512 70582.05
+0.001024 69339.78
+0.002048 70659.16
+0.004096 70900.74
+0.008192 70792.47
+0.016384 70838.19
+0.032768 70842.81
+0.065536 70057.36
+0.131072 70634.85
+0.262144 70743.61
+0.524288 69707.45
+1.05 42635.26
+2.10 24499.44
+4.19 23626.38
+8.39 23407.07
+16.78 23225.08
+33.55 23067.41
+67.11 16946.68
+134.22 14754.88
+268.44 16266.84
+536.87 15644.92
+1073.74 15916.25
+2147.48 15781.39
+4294.97 16002.23
+
+Usage: tlb [-c] [-L <line size>] [-M len[K|M]] [-W <warmup>] [-N <repetitions>]
+
+Memory load parallelism
+Usage: par_mem [-L <line size>] [-M len[K|M]] [-W <warmup>] [-N <repetitions>]
+
+STREAM copy latency: inf nanoseconds
+STREAM copy bandwidth: 0.00 MB/sec
+STREAM scale latency: inf nanoseconds
+STREAM scale bandwidth: 0.00 MB/sec
+STREAM add latency: inf nanoseconds
+STREAM add bandwidth: 0.00 MB/sec
+STREAM triad latency: inf nanoseconds
+STREAM triad bandwidth: 0.00 MB/sec
+STREAM2 fill latency: inf nanoseconds
+STREAM2 fill bandwidth: 0.00 MB/sec
+STREAM2 copy latency: inf nanoseconds
+STREAM2 copy bandwidth: 0.00 MB/sec
+STREAM2 daxpy latency: inf nanoseconds
+STREAM2 daxpy bandwidth: 0.00 MB/sec
+STREAM2 sum latency: inf nanoseconds
+STREAM2 sum bandwidth: 0.00 MB/sec
+
+Memory load latency
+"stride=128
+0.00049 1.116
+0.00098 1.098
+0.00195 1.108
+0.00293 1.097
+0.00391 1.114
+0.00586 1.088
+0.00781 1.111
+0.01172 1.108
+0.01562 1.104
+0.02344 1.104
+0.03125 1.115
+0.04688 1.145
+0.06250 1.938
+0.09375 2.670
+0.12500 2.103
+0.18750 1.935
+0.25000 1.842
+0.37500 1.751
+0.50000 1.719
+0.75000 1.756
+1.00000 1.784
+1.50000 2.247
+2.00000 2.383
+3.00000 2.610
+4.00000 2.484
+6.00000 2.399
+8.00000 2.490
+12.00000 2.427
+16.00000 2.853
+24.00000 3.901
+32.00000 5.017
+48.00000 6.499
+64.00000 6.880
+96.00000 7.319
+128.00000 7.494
+192.00000 7.609
+256.00000 7.695
+384.00000 7.698
+512.00000 7.753
+768.00000 7.760
+1024.00000 7.777
+1536.00000 7.951
+2048.00000 7.908
+3072.00000 7.910
+4096.00000 7.916
+6144.00000 7.916
+
+
+Random load latency
+"stride=16
+0.00049 1.115
+0.00098 1.112
+0.00195 1.109
+0.00293 1.081
+0.00391 1.059
+0.00586 1.039
+0.00781 1.029
+0.01172 1.116
+0.01562 1.117
+0.02344 1.116
+0.03125 1.121
+0.04688 1.132
+0.06250 3.386
+0.09375 3.771
+0.12500 4.017
+0.18750 4.926
+0.25000 4.727
+0.37500 4.938
+0.50000 5.333
+0.75000 5.959
+1.00000 5.646
+1.50000 11.642
+2.00000 15.852
+3.00000 18.826
+4.00000 20.646
+6.00000 22.508
+8.00000 23.625
+12.00000 25.168
+16.00000 30.147
+24.00000 46.452
+32.00000 67.658
+48.00000 86.445
+64.00000 92.874
+96.00000 101.902
+128.00000 104.153
+192.00000 105.796
+256.00000 106.642
+384.00000 107.380
+512.00000 108.212
+768.00000 108.325
+1024.00000 108.945
+1536.00000 109.057
+2048.00000 109.267
+3072.00000 109.526
+4096.00000 109.753
+6144.00000 109.669
+
+
+
+[Tue Jan 16 12:35:50 EST 2024]
